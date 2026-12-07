@@ -1,3 +1,4 @@
+## I found what I wanted somewhere else, I won't be continuing with this, also I hate rust
 # Yarisugi (やりすぎ)
 
 A native Linux proxy toolchain manager designed for hostile network environments, massive node catalogs, and clean system routing.
